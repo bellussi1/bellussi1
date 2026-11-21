@@ -18,7 +18,7 @@ Open to software engineering roles.
 
 ## Building: ATLAS
 
-**[ATLAS](https://atlas-bellussi.pages.dev)** is an open-source visual encyclopedia of history, politics, economics and society. People, works, concepts and events form one typed knowledge graph (**1,320 entities, 12,146 claims with citations, 1,482 sources**), and every claim is classified as documented fact, attributed thesis, interpretation or contested claim.
+**[ATLAS](https://atlas-bellussi.pages.dev)** is an open-source visual encyclopedia of history, politics, economics and society. People, works, concepts and events form one typed knowledge graph (**1,318 entities, 12,146 claims with citations, 1,482 sources, 3,003 relations**), and every claim is classified as documented fact, attributed thesis, interpretation or contested claim.
 
 <a href="https://atlas-bellussi.pages.dev">
   <img src="./assets/atlas-preview.webp?v=2" alt="ATLAS home page with the headline Tudo se liga and a colorful geometric composition" width="100%" />
@@ -53,7 +53,7 @@ Open to software engineering roles.
 
 Engenheiro de software em São Paulo. Arquitetura front-end, design systems, performance e acessibilidade, com TypeScript, Angular, React e Node.js. Engenheiro de Software Pleno na **MarketData**, responsável técnico por Dexco e RecargaPay; antes, no Banco do Brasil. Aberto a posições de engenharia de software.
 
-**[ATLAS](https://atlas-bellussi.pages.dev)** é uma enciclopédia visual open source de história, política, economia e sociedade, sobre um grafo de conhecimento tipado: **1.320 entidades, 12.146 afirmações com citação e 1.482 fontes**. Cada afirmação é classificada como fato documentado, tese atribuída, interpretação ou afirmação controversa. [Site](https://atlas-bellussi.pages.dev) · [Código](https://github.com/bellussi1/ATLAS) · [Como contribuir](https://github.com/bellussi1/ATLAS/blob/master/CONTRIBUTING.md)
+**[ATLAS](https://atlas-bellussi.pages.dev)** é uma enciclopédia visual open source de história, política, economia e sociedade, sobre um grafo de conhecimento tipado: **1.318 entidades, 12.146 afirmações com citação, 1.482 fontes e 3.003 relações**. Cada afirmação é classificada como fato documentado, tese atribuída, interpretação ou afirmação controversa. [Site](https://atlas-bellussi.pages.dev) · [Código](https://github.com/bellussi1/ATLAS) · [Como contribuir](https://github.com/bellussi1/ATLAS/blob/master/CONTRIBUTING.md)
 
 Currículo: [PT](https://bellussi.vercel.app/curriculo-pt.pdf) · [EN](https://bellussi.vercel.app/curriculo-en.pdf)
 
