@@ -18,7 +18,7 @@ Open to software engineering roles.
 
 ## Building: ATLAS
 
-**[ATLAS](https://atlas.bellussi.dev)** is an open-source visual encyclopedia of history, politics, economics and society. People, works, concepts and events form one typed knowledge graph (**1,318 entities, 12,146 claims with citations, 1,482 sources, 3,003 relations**), and every claim is classified as documented fact, attributed thesis, interpretation or contested claim.
+**[ATLAS](https://atlas.bellussi.dev)** is an open-source visual encyclopedia of history, politics, economics and society. People, works, concepts and events form one typed knowledge graph (**1,318 entities, 12,146 claims with citations, 1,482 sources, 3,125 relations**), and every claim is classified as documented fact, attributed thesis, interpretation or contested claim.
 
 <a href="https://atlas.bellussi.dev">
   <img src="./assets/atlas-preview.webp?v=3" alt="ATLAS — Tudo se liga: História, política, economia e sociedade como rede navegável, com fontes em cada afirmação" width="100%" />
@@ -35,7 +35,7 @@ Open to software engineering roles.
   </tr>
 </table>
 
-**Under the hood:** Angular 21 (Signals, prerender), strict TypeScript, Zod-validated content, reproducible Wikipedia/Wikidata/Commons ingestion, content-addressed releases on Cloudflare R2, Playwright + axe in CI, and LLM-assisted extraction that keeps only verbatim citations and never publishes on its own.
+**Under the hood:** Angular 21 (Signals, prerender, bilingual PT-BR/EN UI), strict TypeScript, Zod-validated content, reproducible Wikipedia/Wikidata/Commons ingestion, content-addressed releases and per-reading packages on Cloudflare R2, Playwright + axe in CI, and LLM-assisted extraction that keeps only verbatim citations and never publishes on its own.
 
 [Live](https://atlas.bellussi.dev) · [Source](https://github.com/bellussi1/ATLAS) · [Contribute](https://github.com/bellussi1/ATLAS/blob/master/CONTRIBUTING.md)
 
@@ -53,7 +53,7 @@ Open to software engineering roles.
 
 Engenheiro de software em São Paulo. Arquitetura front-end, design systems, performance e acessibilidade, com TypeScript, Angular, React e Node.js. Engenheiro de Software Pleno na **MarketData**, responsável técnico por Dexco e RecargaPay; antes, no Banco do Brasil. Aberto a posições de engenharia de software.
 
-**[ATLAS](https://atlas.bellussi.dev)** é uma enciclopédia visual open source de história, política, economia e sociedade, sobre um grafo de conhecimento tipado: **1.318 entidades, 12.146 afirmações com citação, 1.482 fontes e 3.003 relações**. Cada afirmação é classificada como fato documentado, tese atribuída, interpretação ou afirmação controversa. [Site](https://atlas.bellussi.dev) · [Código](https://github.com/bellussi1/ATLAS) · [Como contribuir](https://github.com/bellussi1/ATLAS/blob/master/CONTRIBUTING.md)
+**[ATLAS](https://atlas.bellussi.dev)** é uma enciclopédia visual open source de história, política, economia e sociedade, sobre um grafo de conhecimento tipado: **1.318 entidades, 12.146 afirmações com citação, 1.482 fontes e 3.125 relações**. Cada afirmação é classificada como fato documentado, tese atribuída, interpretação ou afirmação controversa. [Site](https://atlas.bellussi.dev) · [Código](https://github.com/bellussi1/ATLAS) · [Como contribuir](https://github.com/bellussi1/ATLAS/blob/master/CONTRIBUTING.md)
 
 Currículo: [PT](https://bellussi.dev/curriculo-pt.pdf) · [EN](https://bellussi.dev/curriculo-en.pdf)
 
