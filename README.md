@@ -21,17 +21,17 @@ Open to software engineering roles.
 **[ATLAS](https://atlas.bellussi.dev)** is an open-source visual encyclopedia of history, politics, economics and society. People, works, concepts and events form one typed knowledge graph (**1,318 entities, 12,146 claims with citations, 1,482 sources, 3,003 relations**), and every claim is classified as documented fact, attributed thesis, interpretation or contested claim.
 
 <a href="https://atlas.bellussi.dev">
-  <img src="./assets/atlas-preview.webp?v=2" alt="ATLAS home page with the headline Tudo se liga and a colorful geometric composition" width="100%" />
+  <img src="./assets/atlas-preview.webp?v=3" alt="ATLAS — Tudo se liga: História, política, economia e sociedade como rede navegável, com fontes em cada afirmação" width="100%" />
 </a>
 
 <table>
   <tr>
-    <td width="50%"><a href="https://atlas.bellussi.dev/leitura/marxismo"><img src="./assets/atlas-reading.webp" alt="ATLAS reading on Marxism with portraits and starting questions" /></a><br /><b>Readings</b> · continuous text with sources beside each claim</td>
-    <td width="50%"><a href="https://atlas.bellussi.dev/itinerarios"><img src="./assets/atlas-itineraries.webp" alt="ATLAS itineraries page with type filters and stamp-style cards" /></a><br /><b>Itineraries</b> · step-by-step routes through the graph</td>
+    <td width="50%"><a href="https://atlas.bellussi.dev/leitura/marxismo"><img src="./assets/atlas-reading.webp?v=2" alt="ATLAS reading on Marxism with geometric stamp illustrations and starting questions" /></a><br /><b>Readings</b> · continuous text with sources beside each claim</td>
+    <td width="50%"><a href="https://atlas.bellussi.dev/itinerarios"><img src="./assets/atlas-itineraries.webp?v=2" alt="ATLAS itineraries page with type filters and stamp-style cards" /></a><br /><b>Itineraries</b> · step-by-step routes through the graph</td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://atlas.bellussi.dev/grafos"><img src="./assets/atlas-graph.webp" alt="ATLAS collection graph with node-type filters" /></a><br /><b>Graph</b> · the whole network, with search and paths</td>
-    <td width="50%"><a href="https://atlas.bellussi.dev/mapa"><img src="./assets/atlas-map.webp" alt="ATLAS world globe with historical connections and a timeline" /></a><br /><b>Map</b> · countries and empires on a globe, 1750 to 2026</td>
+    <td width="50%"><a href="https://atlas.bellussi.dev/grafos"><img src="./assets/atlas-graph.webp?v=2" alt="ATLAS collection graph with node-type filters" /></a><br /><b>Graph</b> · the whole network, with search and paths</td>
+    <td width="50%"><a href="https://atlas.bellussi.dev/mapa"><img src="./assets/atlas-map.webp?v=2" alt="ATLAS world globe with historical connections and a timeline" /></a><br /><b>Map</b> · countries and empires on a globe, 1750 to 2026</td>
   </tr>
 </table>
 
