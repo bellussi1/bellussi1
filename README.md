@@ -18,7 +18,7 @@ Open to software engineering roles.
 
 ## Building: ATLAS
 
-**[ATLAS](https://atlas.bellussi.dev)** is an open-source visual encyclopedia of history, politics, economics and society. People, works, concepts and events form one typed knowledge graph (**1,337 entities, 12,146 claims with citations, 1,658 sources, 3,442 relations**), and every claim is classified as documented fact, attributed thesis, interpretation or contested claim.
+**[ATLAS](https://atlas.bellussi.dev)** is an open-source visual encyclopedia of history, politics, economics and society. People, works, concepts and events form one typed knowledge graph (**1,510 records, 186 readings, 2,232 chapters, 110 itineraries, 4,339 relations, 2,016 sources**), and every claim is classified as documented fact, attributed thesis, interpretation or contested claim.
 
 <a href="https://atlas.bellussi.dev">
   <img src="./assets/atlas-preview.webp?v=3" alt="ATLAS — Tudo se liga: História, política, economia e sociedade como rede navegável, com fontes em cada afirmação" width="100%" />
@@ -53,7 +53,7 @@ Open to software engineering roles.
 
 Engenheiro de software em São Paulo. Arquitetura front-end, design systems, performance e acessibilidade, com TypeScript, Angular, React e Node.js. Engenheiro de Software Pleno na **MarketData**, responsável técnico por Dexco e RecargaPay; antes, no Banco do Brasil. Aberto a posições de engenharia de software.
 
-**[ATLAS](https://atlas.bellussi.dev)** é uma enciclopédia visual open source de história, política, economia e sociedade, sobre um grafo de conhecimento tipado: **1.337 entidades, 12.146 afirmações com citação, 1.658 fontes e 3.442 relações**. Cada afirmação é classificada como fato documentado, tese atribuída, interpretação ou afirmação controversa. [Site](https://atlas.bellussi.dev) · [Código](https://github.com/bellussi1/ATLAS) · [Como contribuir](https://github.com/bellussi1/ATLAS/blob/master/CONTRIBUTING.md)
+**[ATLAS](https://atlas.bellussi.dev)** é uma enciclopédia visual open source de história, política, economia e sociedade, sobre um grafo de conhecimento tipado: **1.510 registros, 186 leituras, 2.232 capítulos, 110 itinerários, 4.339 relações e 2.016 fontes**. Cada afirmação é classificada como fato documentado, tese atribuída, interpretação ou afirmação controversa. [Site](https://atlas.bellussi.dev) · [Código](https://github.com/bellussi1/ATLAS) · [Como contribuir](https://github.com/bellussi1/ATLAS/blob/master/CONTRIBUTING.md)
 
 Currículo: [PT](https://bellussi.dev/curriculo-pt.pdf) · [EN](https://bellussi.dev/curriculo-en.pdf)
 
