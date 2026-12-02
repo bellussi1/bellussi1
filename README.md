@@ -1,60 +1,46 @@
-<div align="center">
-  <img src="./assets/profile-header.png?v=2" alt="Enzo Bellussi, Software Engineer" width="100%" />
-  <br />
-  <a href="https://bellussi.dev">Portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/enzo-bellussi/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:enzobellussi3@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://bellussi.dev/curriculo-en.pdf">Resume</a>
-</div>
+[![Enzo Bellussi, front-end engineer working with Angular and TypeScript, beside a São Paulo engraving](assets/github-banner.png)](https://bellussi.dev/en/)
 
-## Hi, I'm Enzo
+# Enzo Bellussi
 
-Software engineer in São Paulo, Brazil. Front-end architecture, design systems, performance and accessibility, with TypeScript, Angular, React and Node.js. Mid-level Software Engineer at **MarketData**, technical owner for Dexco and RecargaPay; previously at Banco do Brasil.
+Front-end engineer based in São Paulo, Brazil. I build web applications with Angular and TypeScript, with a focus on front-end architecture, accessibility and performance. I’m open to mid-level front-end roles.
 
-Open to software engineering roles.
+[Portfolio in English](https://bellussi.dev/en/) · [Portfólio em português](https://bellussi.dev/) · [LinkedIn](https://www.linkedin.com/in/enzo-bellussi/) · [Email](mailto:enzobellussi3@gmail.com)
 
-## Building: ATLAS
+[Resume in English (PDF)](https://bellussi.dev/curriculo-en.pdf) · [Currículo em português (PDF)](https://bellussi.dev/curriculo-pt.pdf)
 
-**[ATLAS](https://atlas.bellussi.dev)** is an open-source visual encyclopedia of history, politics, economics and society. People, works, concepts and events form one typed knowledge graph (**1,510 records, 186 readings, 2,232 chapters, 110 itineraries, 4,339 relations, 2,016 sources**), and every claim is classified as documented fact, attributed thesis, interpretation or contested claim.
+## Experience
 
-<a href="https://atlas.bellussi.dev">
-  <img src="./assets/atlas-preview.webp?v=3" alt="ATLAS — Tudo se liga: História, política, economia e sociedade como rede navegável, com fontes em cada afirmação" width="100%" />
-</a>
+- **MarketData** — I take technical ownership of front-end work for Dexco and RecargaPay, from architecture and legacy migrations to production releases.
+- **Banco do Brasil** — I helped refactor the international operations portal in Vue.js, supported the internal design system and integrated Node.js microservices.
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://atlas.bellussi.dev/leitura/marxismo"><img src="./assets/atlas-reading.webp?v=2" alt="ATLAS reading on Marxism with geometric stamp illustrations and starting questions" /></a><br /><b>Readings</b> · continuous text with sources beside each claim</td>
-    <td width="50%"><a href="https://atlas.bellussi.dev/itinerarios"><img src="./assets/atlas-itineraries.webp?v=2" alt="ATLAS itineraries page with type filters and stamp-style cards" /></a><br /><b>Itineraries</b> · step-by-step routes through the graph</td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://atlas.bellussi.dev/grafos"><img src="./assets/atlas-graph.webp?v=2" alt="ATLAS collection graph with node-type filters" /></a><br /><b>Graph</b> · the whole network, with search and paths</td>
-    <td width="50%"><a href="https://atlas.bellussi.dev/mapa"><img src="./assets/atlas-map.webp?v=2" alt="ATLAS world globe with historical connections and a timeline" /></a><br /><b>Map</b> · countries and empires on a globe, 1750 to 2026</td>
-  </tr>
-</table>
+I have a degree in Computer Science from Universidade FAM.
 
-**Under the hood:** Angular 21 (Signals, prerender, bilingual PT-BR/EN UI), strict TypeScript, Zod-validated content, reproducible Wikipedia/Wikidata/Commons ingestion, content-addressed releases and per-reading packages on Cloudflare R2, Playwright + axe in CI, and LLM-assisted extraction that keeps only verbatim citations and never publishes on its own.
+## Selected projects
 
-[Live](https://atlas.bellussi.dev) · [Source](https://github.com/bellussi1/ATLAS) · [Contribute](https://github.com/bellussi1/ATLAS/blob/master/CONTRIBUTING.md)
+### ATLAS
 
-## Also
+I’m building [ATLAS](https://atlas.bellussi.dev/), an open-source encyclopedia for exploring history, politics and society. Its typed knowledge graph connects people, works and events. Readers can follow a claim to its source or explore the collection through readings, itineraries, a graph and a map.
 
-- **[KOReader Ecosystem](https://github.com/bellussi1/koreader-ecosystem)**: local-first Windows companion for Calibre, KOReader, Kindle and Hardcover (Electron, React, Python).
-- **[Deploy Preflight](https://github.com/bellussi1/deploy-preflight)**: validates environment variables, build artifacts and endpoints before a deploy (TypeScript CLI).
-- **[Compose Doctor](https://github.com/bellussi1/compose-doctor)**: read-only Docker Compose diagnostics (TypeScript CLI).
-- More on my [profile](https://github.com/bellussi1?tab=repositories) and in the [portfolio](https://bellussi.dev).
+[![ATLAS homepage with choices for exploring the collection, including readings, the graph, the map and itineraries](assets/atlas-home-light.webp)](https://atlas.bellussi.dev/)
 
----
+I use Angular and TypeScript for the interface, Zod for content validation, Cloudflare R2 for versioned reading packages, and Playwright and axe for navigation and accessibility checks.
+
+[Live site](https://atlas.bellussi.dev/) · [Source](https://github.com/bellussi1/ATLAS) · [Case study](https://bellussi.dev/en/#atlas) · [Contribute](https://github.com/bellussi1/ATLAS/blob/master/.github/CONTRIBUTING.md)
+
+### Other work
+
+- [Acervo USP](https://acervousp.bellussi.dev/) brings the publishers’ lists for the USP Book Fair into a searchable catalogue. Visitors can compare editions and share their reading lists.
+- [KOReader Ecosystem](https://github.com/bellussi1/koreader-ecosystem) is a local-first Windows companion for Calibre, KOReader, Kindle and Hardcover.
+- [Deploy Preflight](https://github.com/bellussi1/deploy-preflight) checks deployment configuration, artifacts and endpoints. [Compose Doctor](https://github.com/bellussi1/compose-doctor) diagnoses Docker Compose services in read-only mode.
+- [Portfolio source](https://github.com/bellussi1/bellussi-portifolio) contains the bilingual Astro site and its build-time indexing checks.
 
 <details>
-<summary><strong>Português</strong></summary>
+<summary>Em português</summary>
 
-Engenheiro de software em São Paulo. Arquitetura front-end, design systems, performance e acessibilidade, com TypeScript, Angular, React e Node.js. Engenheiro de Software Pleno na **MarketData**, responsável técnico por Dexco e RecargaPay; antes, no Banco do Brasil. Aberto a posições de engenharia de software.
+Sou engenheiro front-end em São Paulo. Na MarketData, respondo tecnicamente pelas interfaces de Dexco e RecargaPay. Antes, ajudei a refatorar o portal de operações internacionais do Banco do Brasil. Sou bacharel em Ciência da Computação pela Universidade FAM e tenho interesse em vagas de front-end pleno.
 
-**[ATLAS](https://atlas.bellussi.dev)** é uma enciclopédia visual open source de história, política, economia e sociedade, sobre um grafo de conhecimento tipado: **1.510 registros, 186 leituras, 2.232 capítulos, 110 itinerários, 4.339 relações e 2.016 fontes**. Cada afirmação é classificada como fato documentado, tese atribuída, interpretação ou afirmação controversa. [Site](https://atlas.bellussi.dev) · [Código](https://github.com/bellussi1/ATLAS) · [Como contribuir](https://github.com/bellussi1/ATLAS/blob/master/CONTRIBUTING.md)
+Fora do trabalho, desenvolvo o ATLAS, uma enciclopédia aberta com fontes. Também criei o Acervo USP, catálogo pesquisável para a Festa do Livro da USP.
 
-Currículo: [PT](https://bellussi.dev/curriculo-pt.pdf) · [EN](https://bellussi.dev/curriculo-en.pdf)
+[Portfólio](https://bellussi.dev/) · [Estudo de caso do ATLAS](https://bellussi.dev/#atlas) · [Currículo (PDF)](https://bellussi.dev/curriculo-pt.pdf) · [LinkedIn](https://www.linkedin.com/in/enzo-bellussi/)
 
 </details>
