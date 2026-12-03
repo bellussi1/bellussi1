@@ -10,7 +10,7 @@ Front-end engineer based in São Paulo, Brazil. I build web applications with An
 
 ## Experience
 
-- **MarketData** — I take technical ownership of front-end work for Dexco and RecargaPay, from architecture and legacy migrations to production releases.
+- **MarketData** — I take technical ownership of front-end work for enterprise clients in manufacturing and digital payments, from architecture and legacy migrations to production releases.
 - **Banco do Brasil** — I helped refactor the international operations portal in Vue.js, supported the internal design system and integrated Node.js microservices.
 
 I have a degree in Computer Science from Universidade FAM.
@@ -37,7 +37,7 @@ I use Angular and TypeScript for the interface, Zod for content validation, Clou
 <details>
 <summary>Em português</summary>
 
-Sou engenheiro front-end em São Paulo. Na MarketData, respondo tecnicamente pelas interfaces de Dexco e RecargaPay. Antes, ajudei a refatorar o portal de operações internacionais do Banco do Brasil. Sou bacharel em Ciência da Computação pela Universidade FAM e tenho interesse em vagas de front-end pleno.
+Sou engenheiro front-end em São Paulo. Na MarketData, respondo tecnicamente por interfaces de grandes clientes dos setores de indústria e meios de pagamento. Antes, ajudei a refatorar o portal de operações internacionais do Banco do Brasil. Sou bacharel em Ciência da Computação pela Universidade FAM e tenho interesse em vagas de front-end pleno.
 
 Fora do trabalho, desenvolvo o ATLAS, uma enciclopédia aberta com fontes. Também criei o Acervo USP, catálogo pesquisável para a Festa do Livro da USP.
 
